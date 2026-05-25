@@ -1,0 +1,57 @@
+{
+  "name": "lightning-simulator",
+  "version": "2.0.0",
+  "description": "雷电形成与先导模拟 - 分形闪电生成器",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "scripts": {
+    "start": "NODE_ENV=production node server.js",
+    "dev": "NODE_ENV=development node server.js",
+    "win-start": "set NODE_ENV=production&& node server.js",
+    "win-dev": "set NODE_ENV=development&& node server.js"
+  },
+  "keywords": [
+    "lightning",
+    "simulator",
+    "canvas",
+    "fractal",
+    "game",
+    "generative-art"
+  ],
+  "author": "Lightning Simulator Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/example/lightning-simulator"
+  },
+  "bugs": {
+    "url": "https://github.com/example/lightning-simulator/issues"
+  },
+  "homepage": "https://github.com/example/lightning-simulator#readme",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {},
+  "dataSchema": {
+    "version": "2.0.0",
+    "requiredFields": [
+      "score",
+      "complexity",
+      "accuracy",
+      "lightningData"
+    ]
+  },
+  "features": [
+    "分形闪电生成",
+    "时间序列动画",
+    "随机数种子多样性",
+    "电势场引导生长",
+    "数据持久化存储",
+    "导出功能 (JSON/CSV)"
+  ]
+}

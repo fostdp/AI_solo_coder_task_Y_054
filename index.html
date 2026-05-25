@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>雷电形成与先导模拟</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>⚡ 雷电形成与先导模拟</h1>
+            <div class="stats">
+                <div class="stat">
+                    <span>得分:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="stat">
+                    <span>复杂度:</span>
+                    <span id="complexity">0</span>
+                </div>
+                <div class="stat">
+                    <span>准确度:</span>
+                    <span id="accuracy">0%</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="canvas-container">
+            <canvas id="gameCanvas"></canvas>
+            <div class="instructions">
+                <p>🎯 点击云层区域触发闪电</p>
+                <p>⚡ 观察梯级先导向下延伸</p>
+                <p>🌍 地面迎击先导向上迎接</p>
+                <p>💫 主回击后计算得分</p>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button id="resetBtn">重置云层</button>
+            <button id="saveBtn">保存记录</button>
+            <button id="historyBtn">查看历史</button>
+        </div>
+        
+        <div class="pipeline-controls">
+            <div class="control-group">
+                <label>生长速度:</label>
+                <input type="range" id="growthSpeed" min="1" max="5" value="2">
+                <span id="growthSpeedVal">2</span>
+            </div>
+            <div class="control-group">
+                <label>发光强度:</label>
+                <input type="range" id="glowIntensity" min="0" max="100" value="80">
+                <span id="glowIntensityVal">80%</span>
+            </div>
+            <div class="control-group">
+                <label>闪烁频率:</label>
+                <input type="range" id="flickerSpeed" min="10" max="50" value="30">
+                <span id="flickerSpeedVal">30%</span>
+            </div>
+        </div>
+        
+        <div id="historyModal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>闪电历史记录</h2>
+                <div id="historyList"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="game_pipeline.js"></script>
+</body>
+</html>
